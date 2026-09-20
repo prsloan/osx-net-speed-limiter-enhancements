@@ -1,9 +1,13 @@
+# Build products
+.build/
 *.app
-.claude
 .swiftpm
+
+# Local notes / editor state
+.claude
 docs
+.DS_Store
 
 # Local working notes — not shared with the repo
 CLAUDE.md
 docs/architecture-review.md
-
