@@ -1,3 +1,9 @@
 *.app
 .claude
+.swiftpm
+docs
+
+# Local working notes — not shared with the repo
+CLAUDE.md
+docs/architecture-review.md
 
